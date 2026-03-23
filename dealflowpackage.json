@@ -1,0 +1,15 @@
+{
+  "name": "dealflow-reporter",
+  "version": "1.0.0",
+  "description": "Automated monthly deal flow report from Airtable to email",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node -e \"require('./index.js')\" & sleep 2 && kill %1"
+  },
+  "dependencies": {
+    "airtable": "^0.12.0",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.13"
+  }
+}

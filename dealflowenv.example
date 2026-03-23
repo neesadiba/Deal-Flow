@@ -1,0 +1,17 @@
+# Airtable
+AIRTABLE_API_KEY=patXXXXXXXXXXXXXX
+AIRTABLE_BASE_ID=appXXXXXXXXXXXXXX
+AIRTABLE_TABLE_NAME=Deal Flow
+
+# Airtable field names (exact column names in your table)
+FIELD_DATE=Date
+FIELD_GEO=Geography
+FIELD_SECTOR=Sector
+FIELD_RAISE=Requested Raise
+FIELD_STAGE=Stage
+FIELD_STATUS=Status
+
+# Gmail
+EMAIL_FROM=you@gmail.com
+EMAIL_PASSWORD=xxxx xxxx xxxx xxxx
+EMAIL_TO=you@gmail.com
